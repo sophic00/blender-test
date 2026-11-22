@@ -1,0 +1,4 @@
+# Blender output directories — matched at any depth
+render/
+preview/
+frames/
